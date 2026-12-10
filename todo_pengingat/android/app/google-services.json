@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "752947895100",
+    "project_id": "praktikum3-b609c",
+    "storage_bucket": "praktikum3-b609c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:752947895100:android:13c5d032a12659df255c39",
+        "android_client_info": {
+          "package_name": "com.example.todo_firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPuYS9IdZxN-vZgsy4qYyvkPBzTOzBFfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
